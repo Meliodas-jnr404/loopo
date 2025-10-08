@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D Looping Cuboids</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="container">
+      <div class="loading" id="loading">
+        <div class="loader"></div>
+        <div>Loading 3D Scene...</div>
+      </div>
+
+      <div class="ui-overlay">
+        <div class="header fade-in-up">
+          <h1 class="title">3D Cuboid Loop</h1>
+          <div class="subtitle">Endless Animation • Three.js</div>
+        </div>
+
+        <div class="stats fade-in-up">
+          <div class="stat-item">Cuboids: <span id="cuboidCount">12</span></div>
+          <div class="stat-item">FPS: <span id="fps">60</span></div>
+          <div class="stat-item">Rotation: <span id="rotation">0°</span></div>
+        </div>
+
+        <div class="controls fade-in-up">
+          <div class="control-group">
+            <label for="speedControl">Animation Speed</label>
+            <input
+              type="range"
+              id="speedControl"
+              class="slider"
+              min="0"
+              max="2"
+              step="0.1"
+              value="1"
+            />
+          </div>
+          <div class="control-group">
+            <label for="cameraControl">Camera Movement</label>
+            <input
+              type="range"
+              id="cameraControl"
+              class="slider"
+              min="0"
+              max="1"
+              step="0.1"
+              value="0.5"
+            />
+          </div>
+          <div class="control-group">
+            <label for="autoRotate">Auto Rotate</label>
+            <label class="toggle">
+              <input type="checkbox" id="autoRotate" checked />
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
